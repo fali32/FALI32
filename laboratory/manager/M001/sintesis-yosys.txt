@@ -1,0 +1,91 @@
+# Extracto de consola aportado por Facundo Mendez — 2026-12-12
+# No es el log completo de Yosys; se conserva el tramo recibido.
+
+2.49. Executing AUTONAME pass.
+Renamed 86962 objects in module manager.
+<suppressed ~86962 debug messages>
+
+2.50. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `manager'. Setting top module to manager.
+
+2.50.1. Analyzing design hierarchy..
+Top module:  \manager
+
+2.50.2. Analyzing design hierarchy..
+Top module:  \manager
+Removed 0 unused modules.
+
+2.51. Printing statistics.
+
+=== manager ===
+
+        +----------Local Count, excluding submodules.
+        |
+    40307 wires
+    66259 wire bits
+    40307 public wires
+    66259 public wire bits
+       17 ports
+      113 port bits
+    46772 submodules
+     1489   CCU2C
+     4553   L6MUX21
+    28897   LUT4
+    10077   PFUMX
+     1756   TRELLIS_FF
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |
+        - manager
+
+        +----------Count including submodules.
+        |
+    40307 wires
+    66259 wire bits
+    40307 public wires
+    66259 public wire bits
+       17 ports
+      113 port bits
+        - memories
+        - memory bits
+        - processes
+        - cells
+    46772 submodules
+     1489   CCU2C
+     4553   L6MUX21
+    28897   LUT4
+    10077   PFUMX
+     1756   TRELLIS_FF
+
+2.52. Executing CHECK pass (checking for obvious problems).
+Checking module manager...
+Found and reported 0 problems.
+
+2.53. Executing JSON backend.
+
+3. Printing statistics.
+
+=== manager ===
+
+        +----------Local Count, excluding submodules.
+        |
+    40307 wires
+    66259 wire bits
+    40307 public wires
+    66259 public wire bits
+       17 ports
+      113 port bits
+    46772 cells
+     1489   CCU2C
+     4553   L6MUX21
+    28897   LUT4
+    10077   PFUMX
+     1756   TRELLIS_FF
+
+End of script. Logfile hash: 9df6f84208
+Yosys 0.71+238 (git sha1 ca6fc34ae, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+Time spent: 1% 34x opt_expr (0 sec), 1% 25x opt_clean (0 sec), ...
+
+[OSS CAD Suite] D:\fali32\laboratorio>e
