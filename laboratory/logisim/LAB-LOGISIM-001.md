@@ -61,7 +61,7 @@ Comparador de dos bits sin signo. Entradas PRIORIDAD_A y PRIORIDAD_B. Salidas A_
 - El laboratorio representa lógica digital ideal; no sustituye la validación temporal, eléctrica o física de una FPGA ni el diseño de la placa.
 - Los seis módulos son bloques de aprendizaje y prototipado, no un Hardware Manager completo.
 - Las pruebas fueron manuales y comunicadas durante la sesión. No constituyen una verificación exhaustiva.
-- El archivo original FALI32_PRIMOCIRC.circ permanece en la PC de Facundo y todavía no está incorporado al repositorio. Este informe documenta el avance sin reconstruir ni sustituir ese archivo.
+- El archivo original [FALI32_PRIMOCIRC.circ](FALI32_PRIMOCIRC.circ) fue incorporado al repositorio sin modificaciones. Se comprobó que contiene los seis circuitos y que el identificador Git del archivo coincide con el original (d436e28270b37ffcaa58c4b14306c9e94b652bf7). SHA-256: 67f640be74b2ce45011a000cf2655f57584dcf48689463eead1f670516ceb446. No se repitió la simulación en Logisim al archivar el archivo.
 - Próximo bloque previsto: COMPARADOR_DURACION; luego, combinar la lógica de selección conforme a las reglas del Manager. No se ha modificado M001 ni la especificación formal.
 
 **FALI32 — Facundo Mendez, con asistencia de Lía.**
