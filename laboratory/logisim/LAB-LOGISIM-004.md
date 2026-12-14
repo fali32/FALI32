@@ -97,3 +97,7 @@ La alternativa inicial de descomponer, seleccionar y volver a empaquetar fue des
 - Sintetizar y medir utilización, camino crítico y frecuencia alcanzable en el FPGA. No hay mediciones nuevas todavía.
 
 Este informe documenta la sesión; no sustituye al archivo original ni implica que el Hardware Manager completo esté terminado.
+
+## Revisión 4.1
+
+Archivo original actualizado: [FALI32_PRIMOCIRC_v4_1.circ](FALI32_PRIMOCIRC_v4_1.circ), 57.427 bytes, blob `d8fa836602e7af9c18ac4f2cea1da4127a750216`. Comparación textual con v4: únicamente se agregaron tres etiquetas de pines a SELECTOR_BUS_2_TAREA: ENTRADA_SUPERIOR (A), ENTRADA_INFERIOR (B) y SALIDA. No se modificaron conexiones ni otros componentes. Sin resistencias Pull. Esta revisión resuelve el pendiente de nombrar los pines; no se repitió la simulación.
