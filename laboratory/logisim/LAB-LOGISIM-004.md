@@ -3,7 +3,7 @@
 **Fecha:** 13–14 de diciembre de 2026 (Argentina)  
 **Entorno:** Logisim-evolution 5.1.0  
 **Antecedente:** [LAB-LOGISIM-003](LAB-LOGISIM-003.md)  
-**Último archivo de circuito archivado:** [FALI32_PRIMOCIRC_v3.circ](FALI32_PRIMOCIRC_v3.circ), con 11 circuitos. El archivo actualizado de 14 circuitos aún está pendiente de recepción.
+**Archivo original archivado:** [FALI32_PRIMOCIRC_v4.circ](FALI32_PRIMOCIRC_v4.circ), 14 circuitos, 57.293 bytes, blob Git `743f986c696d037597ad32f0a9c9d506a0e3cb3e` verificado contra el archivo recibido.
 
 ## Objetivo
 
@@ -90,7 +90,7 @@ La alternativa inicial de descomponer, seleccionar y volver a empaquetar fue des
 
 ## Pendientes
 
-- Archivar el .circ actualizado con los 14 circuitos y revisar su contenido, los nombres de pines y la ausencia de resistencias Pull no previstas.
+- Nombrar los tres pines del nuevo selector en una futura revisión. El archivo original archivado conserva el nombre exacto SELECTOR_BUS_2_TAREA (singular); en el informe se utiliza SELECTOR_BUS_2_TAREAS como nombre descriptivo. Se verificó la ausencia de resistencias Pull y la asignación de los campos en ambos separadores mediante inspección XML, sin repetir la simulación.
 - Repetir los casos pendientes y probar patrones mixtos y límites de campos.
 - Construir SELECTOR_BUS_4_TAREAS con tres instancias del nuevo selector, validarlo en cascada y ampliar hacia 8, 16 y 32 tareas. Se conservan los selectores anteriores como referencia.
 - Resolver el desbordamiento de las marcas temporales y diseñar la selección/asignación de dos ganadores sin duplicaciones.
